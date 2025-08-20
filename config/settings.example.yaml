@@ -1,0 +1,21 @@
+model:
+  provider: "qwen"        # qwen | k2 | gemini
+  temperature: 0.2
+  top_p: 0.3
+  timeout_s: 30
+  max_tokens: 800
+  seed: 42
+keys:
+  qwen_api_key: your-key
+  k2_api_key: your-key
+  gemini_api_key: your-key
+retrieval:
+  encoder: "BAAI/bge-small-zh-v1.5"
+  bm25_topk: 20
+  dense_topk: 20
+  rerank_topk: 5
+guardrails:
+  enforce_citation: true
+  banned_patterns:
+    - "保证赔付"
+    - "百分之百理赔"

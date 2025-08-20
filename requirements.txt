@@ -1,0 +1,25 @@
+python-dotenv>=1.0.1
+pydantic>=2.8
+typer>=0.12
+rich>=13.7
+loguru>=0.7
+tqdm>=4.66
+ujson>=5.10
+
+python-docx>=1.1
+pdfminer.six>=20231228
+regex>=2024.5
+
+faiss-cpu>=1.8
+rank-bm25>=0.2
+# elasticsearch>=8.14  # 可选
+
+sentence-transformers>=3.0
+
+fastapi>=0.111
+uvicorn[standard]>=0.30
+
+numpy>=1.26
+pandas>=2.2
+
+streamlit>=1.36
